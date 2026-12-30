@@ -175,9 +175,6 @@ jobs:
             install: clang-22
           - toolset: clang
             cxxstd: "03,11,14,17,20,2b"
-            os: macos-14
-          - toolset: clang
-            cxxstd: "03,11,14,17,20,2b"
             os: macos-15
           - toolset: clang
             cxxstd: "03,11,14,17,20,23,2c"
@@ -261,14 +258,10 @@ jobs:
             cxxstd: "14,17,20,latest"
             addrmd: 32,64
             os: windows-2022
-          - toolset: clang-win
-            cxxstd: "14,17,20,latest"
-            addrmd: 32,64
-            os: windows-2025
           - toolset: gcc
             cxxstd: "03,11,14,17,2a"
             addrmd: 64
-            os: windows-2022
+            os: windows-2025
 
     runs-on: ${{matrix.os}}
 
