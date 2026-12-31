@@ -5,6 +5,11 @@ struct/class members, and primitives for querying this information. See
 [the documentation](https://www.boost.org/doc/libs/develop/libs/describe/)
 for more information and usage examples.
 
+The headers can also be included in C++03 or C++11 mode. In these modes, the
+`BOOST_DESCRIBE_*` annotation macros expand to nothing, so a library can
+annotate its types without raising its own language-version requirement.
+The reflection functionality requires C++14 or later.
+
 ## Supported Compilers
 
 * GCC 5 or later with `-std=c++14` or above
